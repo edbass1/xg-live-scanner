@@ -9227,8 +9227,11 @@
   "min_odd": 1.18,
   "rel": "BASSA",
   "url": "https://www.fotmob.com/match/5749760",
-  "finale": null,
-  "esito": null
+  "finale": [
+   4,
+   0
+  ],
+  "esito": "SÌ"
  },
  "5847244": {
   "ora": "29/11/2026 19:07",
@@ -9251,7 +9254,10 @@
   "min_odd": 1.09,
   "rel": "MEDIA",
   "url": "https://www.fotmob.com/match/5847244",
-  "finale": null,
-  "esito": null
+  "finale": [
+   2,
+   1
+  ],
+  "esito": "NO"
  }
 }
