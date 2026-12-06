@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-06T08:38:14+00:00",
+ "updated": "2026-12-06T17:26:50+00:00",
  "fonte": "365scores",
- "live_tot": 4,
- "senza_xg": 0,
- "matches": []
+ "live_tot": 62,
+ "senza_xg": 39,
+ "matches": [
+  {
+   "id": 4755319,
+   "lega": "Bundesliga",
+   "casa": "SV 07 Elversberg",
+   "ospite": "Stuttgart",
+   "min": 45,
+   "tempo": "Intervallo",
+   "gol": [
+    3,
+    0
+   ],
+   "url": "https://www.365scores.com/football/match/bundesliga-25/sv-07-elversberg-stuttgart-418-338-25#id=4755319",
+   "fonte": "365scores",
+   "xg": [
+    1.89,
+    1.26
+   ],
+   "sot": 6.0,
+   "tiri": 22.0,
+   "corner": 4.0,
+   "p": 0.9918,
+   "fair": 1.01,
+   "min_odd": 1.06,
+   "lam": 4.8,
+   "verdict": "GIOCABILE",
+   "rel": "BASSA",
+   "warn": [],
+   "thr_xg": 1.05,
+   "thr_sot": 3.8,
+   "xm": 1.89,
+   "line": "Over 3.5"
+  }
+ ]
 }
