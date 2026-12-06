@@ -9281,8 +9281,11 @@
   "min_odd": 1.06,
   "rel": "BASSA",
   "url": "https://www.365scores.com/football/match/bundesliga-25/sv-07-elversberg-stuttgart-418-338-25#id=4755319",
-  "finale": null,
-  "esito": null,
+  "finale": [
+   5,
+   2
+  ],
+  "esito": "SÌ",
   "fonte": "365scores"
  }
 }
