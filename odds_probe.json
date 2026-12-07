@@ -1,9 +1,29 @@
 {
-  "generated_utc": "2026-12-06T12:12:04Z",
+  "generated_utc": "2026-12-07T13:50:03Z",
   "purpose": "Ricerca gratuita di quote storiche live Over; nessuna quota viene inventata.",
   "source": "MoviOdds public API, historical bet365 odds archive",
   "checked_matches": 4,
   "results": [
+    {
+      "fotmob_id": "4755319",
+      "match": "SV 07 Elversberg - Stuttgart",
+      "date_alert": "06/12/2026 18:26",
+      "alert_minute": 45,
+      "score_at_alert": [
+        3,
+        0
+      ],
+      "final_score": [
+        5,
+        2
+      ],
+      "target_over_line": 3.5,
+      "verified_live_quote": null,
+      "lookup": {
+        "status": "source_error",
+        "reason": "HTTPError: HTTP Error 401: Unauthorized"
+      }
+    },
     {
       "fotmob_id": "5749760",
       "match": "Roma - Monza",
@@ -56,26 +76,6 @@
       "final_score": [
         2,
         0
-      ],
-      "target_over_line": 2.5,
-      "verified_live_quote": null,
-      "lookup": {
-        "status": "source_error",
-        "reason": "HTTPError: HTTP Error 401: Unauthorized"
-      }
-    },
-    {
-      "fotmob_id": "5868134",
-      "match": "Getafe - Atlético Madrid",
-      "date_alert": "22/11/2026 21:56",
-      "alert_minute": 45,
-      "score_at_alert": [
-        0,
-        2
-      ],
-      "final_score": [
-        0,
-        3
       ],
       "target_over_line": 2.5,
       "verified_live_quote": null,
