@@ -1,7 +1,72 @@
 {
- "updated": "2026-12-12T03:26:15+00:00",
+ "updated": "2026-12-12T18:43:03+00:00",
  "fonte": "365scores",
- "live_tot": 1,
- "senza_xg": 0,
- "matches": []
+ "live_tot": 60,
+ "senza_xg": 11,
+ "matches": [
+  {
+   "id": 4750755,
+   "lega": "LaLiga",
+   "casa": "Malaga",
+   "ospite": "FC Barcelona",
+   "min": 51,
+   "tempo": "51'",
+   "gol": [
+    0,
+    3
+   ],
+   "url": "https://www.365scores.com/football/match/laliga-11/malaga-barcelona-152-132-11#id=4750755",
+   "fonte": "365scores",
+   "xg": [
+    0.29,
+    2.38
+   ],
+   "sot": 7.0,
+   "tiri": 14.0,
+   "corner": 4.0,
+   "p": 0.9599,
+   "fair": 1.04,
+   "min_odd": 1.09,
+   "lam": 3.22,
+   "verdict": "GIOCABILE",
+   "rel": "BASSA",
+   "warn": [],
+   "thr_xg": 1.19,
+   "thr_sot": 4.2,
+   "xm": 2.38,
+   "line": "Over 3.5"
+  },
+  {
+   "id": 4755313,
+   "lega": "Bundesliga",
+   "casa": "Borussia Mönchengladbach",
+   "ospite": "Eintracht Frankfurt",
+   "min": 54,
+   "tempo": "54'",
+   "gol": [
+    1,
+    1
+   ],
+   "url": "https://www.365scores.com/football/match/bundesliga-25/borussia-monchengladbach-eintracht-frankfurt-349-337-25#id=4755313",
+   "fonte": "365scores",
+   "xg": [
+    0.45,
+    1.68
+   ],
+   "sot": 7.0,
+   "tiri": 23.0,
+   "corner": 9.0,
+   "p": 0.9389,
+   "fair": 1.07,
+   "min_odd": 1.12,
+   "lam": 2.8,
+   "verdict": "GIOCABILE",
+   "rel": "MEDIA",
+   "warn": [],
+   "thr_xg": 1.26,
+   "thr_sot": 4.5,
+   "xm": 1.68,
+   "line": "Over 2.5"
+  }
+ ]
 }
