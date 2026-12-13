@@ -1,9 +1,49 @@
 {
-  "generated_utc": "2026-12-12T18:32:48Z",
+  "generated_utc": "2026-12-13T18:00:33Z",
   "purpose": "Ricerca gratuita di quote storiche live Over; nessuna quota viene inventata.",
   "source": "MoviOdds public API, historical bet365 odds archive",
   "checked_matches": 4,
   "results": [
+    {
+      "fotmob_id": "4750755",
+      "match": "Malaga - FC Barcelona",
+      "date_alert": "12/12/2026 19:43",
+      "alert_minute": 51,
+      "score_at_alert": [
+        0,
+        3
+      ],
+      "final_score": [
+        0,
+        6
+      ],
+      "target_over_line": 3.5,
+      "verified_live_quote": null,
+      "lookup": {
+        "status": "source_error",
+        "reason": "HTTPError: HTTP Error 401: Unauthorized"
+      }
+    },
+    {
+      "fotmob_id": "4755313",
+      "match": "Borussia Mönchengladbach - Eintracht Frankfurt",
+      "date_alert": "12/12/2026 19:43",
+      "alert_minute": 54,
+      "score_at_alert": [
+        1,
+        1
+      ],
+      "final_score": [
+        2,
+        2
+      ],
+      "target_over_line": 2.5,
+      "verified_live_quote": null,
+      "lookup": {
+        "status": "source_error",
+        "reason": "HTTPError: HTTP Error 401: Unauthorized"
+      }
+    },
     {
       "fotmob_id": "4755319",
       "match": "SV 07 Elversberg - Stuttgart",
@@ -38,46 +78,6 @@
         0
       ],
       "target_over_line": 3.5,
-      "verified_live_quote": null,
-      "lookup": {
-        "status": "source_error",
-        "reason": "HTTPError: HTTP Error 401: Unauthorized"
-      }
-    },
-    {
-      "fotmob_id": "5847244",
-      "match": "Lokomotiv Moscow - Dynamo Makhachkala",
-      "date_alert": "29/11/2026 19:07",
-      "alert_minute": 59,
-      "score_at_alert": [
-        2,
-        1
-      ],
-      "final_score": [
-        2,
-        1
-      ],
-      "target_over_line": 3.5,
-      "verified_live_quote": null,
-      "lookup": {
-        "status": "source_error",
-        "reason": "HTTPError: HTTP Error 401: Unauthorized"
-      }
-    },
-    {
-      "fotmob_id": "1000022854",
-      "match": "Toluca - Atlas",
-      "date_alert": "26/11/2026 03:28",
-      "alert_minute": 67,
-      "score_at_alert": [
-        2,
-        0
-      ],
-      "final_score": [
-        2,
-        0
-      ],
-      "target_over_line": 2.5,
       "verified_live_quote": null,
       "lookup": {
         "status": "source_error",
