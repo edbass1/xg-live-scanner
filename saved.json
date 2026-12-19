@@ -9365,6 +9365,34 @@
   "min_odd": 1.06,
   "rel": "BASSA",
   "url": "https://www.365scores.com/football/match/championship-1/watford-fc-bolton-4-118-1#id=4745959",
+  "finale": [
+   3,
+   2
+  ],
+  "esito": "SÌ",
+  "fonte": "365scores"
+ },
+ "4903528": {
+  "ora": "19/12/2026 18:49",
+  "lega": "Coupe de France - Round of 64",
+  "casa": "FC St Paul en Jarez",
+  "ospite": "Troyes",
+  "min": 45,
+  "gol": [
+   0,
+   3
+  ],
+  "xg": [
+   0.16,
+   1.58
+  ],
+  "sot": 8.0,
+  "tiri": 18.0,
+  "corner": 6.0,
+  "p": 0.9471,
+  "min_odd": 1.11,
+  "rel": "BASSA",
+  "url": "https://www.365scores.com/football/match/coupe-de-france-37/fc-st-paul-en-jarez-troyes-98805-488-37#id=4903528",
   "finale": null,
   "esito": null,
   "fonte": "365scores"
