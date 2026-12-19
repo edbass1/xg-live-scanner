@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-19T07:37:02+00:00",
+ "updated": "2026-12-19T13:33:07+00:00",
  "fonte": "365scores",
- "live_tot": 6,
- "senza_xg": 0,
- "matches": []
+ "live_tot": 69,
+ "senza_xg": 13,
+ "matches": [
+  {
+   "id": 4745959,
+   "lega": "Championship",
+   "casa": "Watford FC",
+   "ospite": "Bolton",
+   "min": 45,
+   "tempo": "Intervallo",
+   "gol": [
+    3,
+    1
+   ],
+   "url": "https://www.365scores.com/football/match/championship-1/watford-fc-bolton-4-118-1#id=4745959",
+   "fonte": "365scores",
+   "xg": [
+    2.02,
+    0.4
+   ],
+   "sot": 8.0,
+   "tiri": 14.0,
+   "corner": 7.0,
+   "p": 0.9886,
+   "fair": 1.01,
+   "min_odd": 1.06,
+   "lam": 4.48,
+   "verdict": "GIOCABILE",
+   "rel": "BASSA",
+   "warn": [],
+   "thr_xg": 1.05,
+   "thr_sot": 3.8,
+   "xm": 2.02,
+   "line": "Over 4.5"
+  }
+ ]
 }

@@ -9343,5 +9343,30 @@
   ],
   "esito": "SÌ",
   "fonte": "365scores"
+ },
+ "4745959": {
+  "ora": "19/12/2026 14:33",
+  "lega": "Championship",
+  "casa": "Watford FC",
+  "ospite": "Bolton",
+  "min": 45,
+  "gol": [
+   3,
+   1
+  ],
+  "xg": [
+   2.02,
+   0.4
+  ],
+  "sot": 8.0,
+  "tiri": 14.0,
+  "corner": 7.0,
+  "p": 0.9886,
+  "min_odd": 1.06,
+  "rel": "BASSA",
+  "url": "https://www.365scores.com/football/match/championship-1/watford-fc-bolton-4-118-1#id=4745959",
+  "finale": null,
+  "esito": null,
+  "fonte": "365scores"
  }
 }
