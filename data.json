@@ -1,40 +1,7 @@
 {
- "updated": "2026-12-19T17:49:41+00:00",
+ "updated": "2026-12-19T20:36:16+00:00",
  "fonte": "365scores",
- "live_tot": 64,
- "senza_xg": 20,
- "matches": [
-  {
-   "id": 4903528,
-   "lega": "Coupe de France - Round of 64",
-   "casa": "FC St Paul en Jarez",
-   "ospite": "Troyes",
-   "min": 45,
-   "tempo": "Intervallo",
-   "gol": [
-    0,
-    3
-   ],
-   "url": "https://www.365scores.com/football/match/coupe-de-france-37/fc-st-paul-en-jarez-troyes-98805-488-37#id=4903528",
-   "fonte": "365scores",
-   "xg": [
-    0.16,
-    1.58
-   ],
-   "sot": 8.0,
-   "tiri": 18.0,
-   "corner": 6.0,
-   "p": 0.9471,
-   "fair": 1.06,
-   "min_odd": 1.11,
-   "lam": 2.94,
-   "verdict": "GIOCABILE",
-   "rel": "BASSA",
-   "warn": [],
-   "thr_xg": 1.05,
-   "thr_sot": 3.8,
-   "xm": 1.58,
-   "line": "Over 3.5"
-  }
- ]
+ "live_tot": 23,
+ "senza_xg": 5,
+ "matches": []
 }

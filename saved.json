@@ -9393,8 +9393,11 @@
   "min_odd": 1.11,
   "rel": "BASSA",
   "url": "https://www.365scores.com/football/match/coupe-de-france-37/fc-st-paul-en-jarez-troyes-98805-488-37#id=4903528",
-  "finale": null,
-  "esito": null,
+  "finale": [
+   0,
+   7
+  ],
+  "esito": "SÌ",
   "fonte": "365scores"
  }
 }
