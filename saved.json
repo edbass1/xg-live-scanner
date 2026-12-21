@@ -9421,8 +9421,11 @@
   "min_odd": 1.09,
   "rel": "BASSA",
   "url": "https://www.365scores.com/football/match/saudi-league-649/al-riyadh-sc-al-hilal-riyadh-12135-5457-649#id=4876161",
-  "finale": null,
-  "esito": null,
+  "finale": [
+   0,
+   4
+  ],
+  "esito": "SÌ",
   "fonte": "365scores"
  }
 }
