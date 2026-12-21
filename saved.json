@@ -9399,5 +9399,30 @@
   ],
   "esito": "SÌ",
   "fonte": "365scores"
+ },
+ "4876161": {
+  "ora": "21/12/2026 16:54",
+  "lega": "Saudi League",
+  "casa": "Al Riyadh SC",
+  "ospite": "Al Hilal Riyadh",
+  "min": 49,
+  "gol": [
+   0,
+   3
+  ],
+  "xg": [
+   0.09,
+   2.3
+  ],
+  "sot": 8.0,
+  "tiri": 17.0,
+  "corner": 5.0,
+  "p": 0.9625,
+  "min_odd": 1.09,
+  "rel": "BASSA",
+  "url": "https://www.365scores.com/football/match/saudi-league-649/al-riyadh-sc-al-hilal-riyadh-12135-5457-649#id=4876161",
+  "finale": null,
+  "esito": null,
+  "fonte": "365scores"
  }
 }

@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-21T06:24:30+00:00",
+ "updated": "2026-12-21T15:54:12+00:00",
  "fonte": "365scores",
- "live_tot": 0,
- "senza_xg": 0,
- "matches": []
+ "live_tot": 8,
+ "senza_xg": 4,
+ "matches": [
+  {
+   "id": 4876161,
+   "lega": "Saudi League",
+   "casa": "Al Riyadh SC",
+   "ospite": "Al Hilal Riyadh",
+   "min": 49,
+   "tempo": "49'",
+   "gol": [
+    0,
+    3
+   ],
+   "url": "https://www.365scores.com/football/match/saudi-league-649/al-riyadh-sc-al-hilal-riyadh-12135-5457-649#id=4876161",
+   "fonte": "365scores",
+   "xg": [
+    0.09,
+    2.3
+   ],
+   "sot": 8.0,
+   "tiri": 17.0,
+   "corner": 5.0,
+   "p": 0.9625,
+   "fair": 1.04,
+   "min_odd": 1.09,
+   "lam": 3.28,
+   "verdict": "GIOCABILE",
+   "rel": "BASSA",
+   "warn": [],
+   "thr_xg": 1.14,
+   "thr_sot": 4.1,
+   "xm": 2.3,
+   "line": "Over 3.5"
+  }
+ ]
 }
