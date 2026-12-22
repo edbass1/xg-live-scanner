@@ -1,9 +1,29 @@
 {
-  "generated_utc": "2026-12-21T10:52:59Z",
+  "generated_utc": "2026-12-22T10:29:21Z",
   "purpose": "Ricerca gratuita di quote storiche live Over; nessuna quota viene inventata.",
   "source": "MoviOdds public API, historical bet365 odds archive",
   "checked_matches": 4,
   "results": [
+    {
+      "fotmob_id": "4876161",
+      "match": "Al Riyadh SC - Al Hilal Riyadh",
+      "date_alert": "21/12/2026 16:54",
+      "alert_minute": 49,
+      "score_at_alert": [
+        0,
+        3
+      ],
+      "final_score": [
+        0,
+        4
+      ],
+      "target_over_line": 3.5,
+      "verified_live_quote": null,
+      "lookup": {
+        "status": "source_error",
+        "reason": "HTTPError: HTTP Error 401: Unauthorized"
+      }
+    },
     {
       "fotmob_id": "4903528",
       "match": "FC St Paul en Jarez - Troyes",
@@ -58,26 +78,6 @@
         6
       ],
       "target_over_line": 3.5,
-      "verified_live_quote": null,
-      "lookup": {
-        "status": "source_error",
-        "reason": "HTTPError: HTTP Error 401: Unauthorized"
-      }
-    },
-    {
-      "fotmob_id": "4755313",
-      "match": "Borussia Mönchengladbach - Eintracht Frankfurt",
-      "date_alert": "12/12/2026 19:43",
-      "alert_minute": 54,
-      "score_at_alert": [
-        1,
-        1
-      ],
-      "final_score": [
-        2,
-        2
-      ],
-      "target_over_line": 2.5,
       "verified_live_quote": null,
       "lookup": {
         "status": "source_error",
